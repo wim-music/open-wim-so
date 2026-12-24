@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["NA6F535WLX.so.wim.app"],
+        "components": [
+          { "/": "/", "exclude": true },
+          { "/": "/legal*", "exclude": true },
+          { "/": "/secret-tape*", "exclude": true },
+          { "/": "*" }
+        ]
+      }
+    ]
+  }
+}

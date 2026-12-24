@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "so.wim.app",
+      "sha256_cert_fingerprints": [
+        "B2:D1:4C:24:43:C4:C2:C7:9D:09:CB:9A:2D:25:AC:0D:98:C4:6C:37:6B:BA:2F:9C:68:F0:41:10:10:60:A6:1E"
+      ]
+    }
+  }
+]
