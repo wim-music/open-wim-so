@@ -5,7 +5,9 @@
       "namespace": "android_app",
       "package_name": "so.wim.app",
       "sha256_cert_fingerprints": [
-        "B2:D1:4C:24:43:C4:C2:C7:9D:09:CB:9A:2D:25:AC:0D:98:C4:6C:37:6B:BA:2F:9C:68:F0:41:10:10:60:A6:1E"
+        "B2:D1:4C:24:43:C4:C2:C7:9D:09:CB:9A:2D:25:AC:0D:98:C4:6C:37:6B:BA:2F:9C:68:F0:41:10:10:60:A6:1E",
+        "07:37:14:A4:67:68:18:FF:7E:9E:FB:F0:11:0C:89:DC:D8:EB:F1:96:8B:D7:A0:99:C2:5E:B5:2F:23:10:AC:1C",
+        "B5:1F:D6:05:F8:67:AF:AA:F9:E6:F8:7D:03:61:BD:96:F8:A0:98:78:3B:0C:6D:C2:2B:08:45:1B:9D:93:AE:EC"
       ]
     }
   }
